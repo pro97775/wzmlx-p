@@ -6,9 +6,7 @@ anytree
 apscheduler
 aioaria2
 aioqbt
-beautifulsoup4
 imdbinfo
-curl_cffi
 cloudscraper
 dnspython
 fastapi
@@ -28,8 +26,7 @@ pillow
 psutil
 pycountry
 pymongo
-pyrotgfork
-pytgcrypto
+wzgram
 python-magic
 pytz
 qbittorrent-api
